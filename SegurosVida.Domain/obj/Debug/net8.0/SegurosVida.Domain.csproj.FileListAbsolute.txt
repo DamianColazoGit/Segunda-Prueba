@@ -1,0 +1,11 @@
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\bin\Debug\net8.0\SegurosVida.Domain.deps.json
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\bin\Debug\net8.0\SegurosVida.Domain.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\bin\Debug\net8.0\SegurosVida.Domain.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\SegurosVida.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\SegurosVida.Domain.AssemblyInfoInputs.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\SegurosVida.Domain.AssemblyInfo.cs
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\SegurosVida.Domain.csproj.CoreCompileInputs.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\SegurosVida.Domain.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\refint\SegurosVida.Domain.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\SegurosVida.Domain.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Domain\obj\Debug\net8.0\ref\SegurosVida.Domain.dll

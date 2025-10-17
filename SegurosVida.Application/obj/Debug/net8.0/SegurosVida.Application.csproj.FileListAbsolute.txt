@@ -1,0 +1,17 @@
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\bin\Debug\net8.0\SegurosVida.Application.deps.json
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\bin\Debug\net8.0\SegurosVida.Application.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\bin\Debug\net8.0\SegurosVida.Application.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\bin\Debug\net8.0\SegurosVida.Domain.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\bin\Debug\net8.0\SegurosVida.Infrastructure.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\bin\Debug\net8.0\SegurosVida.Domain.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\bin\Debug\net8.0\SegurosVida.Infrastructure.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.csproj.AssemblyReference.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.AssemblyInfoInputs.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.AssemblyInfo.cs
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.csproj.CoreCompileInputs.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.csproj.CopyComplete
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\refint\SegurosVida.Application.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\SegurosVida.Application.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Application\obj\Debug\net8.0\ref\SegurosVida.Application.dll

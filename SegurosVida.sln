@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SegurosVida.API", "SegurosVida.API\SegurosVida.API.csproj", "{ED218704-9DBF-4D6E-8AD3-7703224265F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SegurosVida.Application", "SegurosVida.Application\SegurosVida.Application.csproj", "{069BF1E9-AF82-494D-97B4-98C539D51D70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SegurosVida.Domain", "SegurosVida.Domain\SegurosVida.Domain.csproj", "{B8BE92C8-79E5-4017-BDCD-5A82280324F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SegurosVida.Infrastructure", "SegurosVida.Infrastructure\SegurosVida.Infrastructure.csproj", "{D6BD2735-E144-4174-9D83-2ED71230C671}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SegurosVida.Tests", "SegurosVida.Tests\SegurosVida.Tests.csproj", "{DCFDBD62-774C-44F7-A68D-079C2D3C9E02}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED218704-9DBF-4D6E-8AD3-7703224265F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED218704-9DBF-4D6E-8AD3-7703224265F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED218704-9DBF-4D6E-8AD3-7703224265F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED218704-9DBF-4D6E-8AD3-7703224265F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{069BF1E9-AF82-494D-97B4-98C539D51D70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{069BF1E9-AF82-494D-97B4-98C539D51D70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{069BF1E9-AF82-494D-97B4-98C539D51D70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{069BF1E9-AF82-494D-97B4-98C539D51D70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8BE92C8-79E5-4017-BDCD-5A82280324F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8BE92C8-79E5-4017-BDCD-5A82280324F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8BE92C8-79E5-4017-BDCD-5A82280324F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8BE92C8-79E5-4017-BDCD-5A82280324F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6BD2735-E144-4174-9D83-2ED71230C671}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6BD2735-E144-4174-9D83-2ED71230C671}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6BD2735-E144-4174-9D83-2ED71230C671}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6BD2735-E144-4174-9D83-2ED71230C671}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCFDBD62-774C-44F7-A68D-079C2D3C9E02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCFDBD62-774C-44F7-A68D-079C2D3C9E02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCFDBD62-774C-44F7-A68D-079C2D3C9E02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCFDBD62-774C-44F7-A68D-079C2D3C9E02}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

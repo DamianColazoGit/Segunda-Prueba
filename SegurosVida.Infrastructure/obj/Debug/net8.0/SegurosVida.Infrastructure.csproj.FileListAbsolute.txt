@@ -1,0 +1,17 @@
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\bin\Debug\net8.0\SegurosVida.Infrastructure.deps.json
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\bin\Debug\net8.0\SegurosVida.Infrastructure.runtimeconfig.json
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\bin\Debug\net8.0\SegurosVida.Infrastructure.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\bin\Debug\net8.0\SegurosVida.Infrastructure.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\bin\Debug\net8.0\SegurosVida.Domain.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\bin\Debug\net8.0\SegurosVida.Domain.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.AssemblyInfo.cs
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.csproj.CopyComplete
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\refint\SegurosVida.Infrastructure.dll
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.pdb
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\SegurosVida.Infrastructure.genruntimeconfig.cache
+C:\Users\damia\Desktop\Damian\Trabajo\Técnico Bitsion\Segunda Prueba\SegurosVida.Infrastructure\obj\Debug\net8.0\ref\SegurosVida.Infrastructure.dll
